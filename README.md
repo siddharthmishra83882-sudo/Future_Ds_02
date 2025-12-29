@@ -17,7 +17,7 @@ The dashboard enables data-driven decision-making by clearly presenting key KPIs
 ## Tools and Technologies 
 - Power BI
 - Microsoft Excel
-- Data Modelling and DAX
+- Data Modelling and DAX ( KPI calculation )
 
 ## Dashboard Highlights 
 - ROI by Marketing Channel
@@ -27,4 +27,6 @@ The dashboard enables data-driven decision-making by clearly presenting key KPIs
 
 ## Author 
 **Siddharth Mishra**
-Aspiring Data Analyst |  Power BI | Excel | SQL
+Aspiring Data Analyst 
+Skills: Power BI | Excel | SQL 
+Open to Data Analyst Internships 
